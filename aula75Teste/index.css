@@ -1,0 +1,15 @@
+
+.invalido {
+    color:white;
+    font-size: 20px;
+    background:red;
+
+}
+
+
+.valido {
+    color: white;
+    font-size: 20px;
+    background:green;
+
+}
